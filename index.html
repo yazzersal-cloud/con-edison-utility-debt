@@ -19,6 +19,14 @@
       line-height: 1.25;
       margin-bottom: 0.4rem;
     }
+    .subhead {
+      font-size: 1.15rem;
+      line-height: 1.4;
+      color: #444;
+      margin-top: 0;
+      margin-bottom: 0.75rem;
+      font-weight: normal;
+    }
     .byline {
       font-family: Arial, sans-serif;
       font-size: 0.9rem;
@@ -29,11 +37,17 @@
       font-size: 1.05rem;
       margin-bottom: 1.2rem;
     }
-    .chart-box {
+    figure.chart-box {
       margin: 1.75rem 0;
       padding: 0.75rem;
       background: #ffffff;
       border: 1px solid #e0e0e0;
+    }
+    figcaption {
+      font-family: Arial, sans-serif;
+      font-size: 0.82rem;
+      color: #555;
+      margin-top: 0.5rem;
     }
     blockquote {
       border-left: 3px solid #222;
@@ -57,14 +71,16 @@
 <body>
   <article>
     <h1>Con Edison Residential Utility Debt Reaches $898.8 Million Ahead of Winter</h1>
+    <p class="subhead">More than 406,500 customer accounts fell at least 60 days behind on bills in October as shutoffs topped 22,900.</p>
     <div class="byline">By Yasser Saleh | December 11, 2026</div>
 
-    <p>More than 406,500 residential Con Edison accounts were at least 60 days behind on utility payments in October 2026, carrying $898,784,675 in total arrears, according to New York State Public Service Commission filings compiled by the Public Utility Law Project of New York (PULP).</p>
+    <p><strong>NEW YORK —</strong> More than 406,500 residential Con Edison accounts were at least 60 days behind on utility payments in October 2026, carrying $898,784,675 in total arrears, according to New York State Public Service Commission filings compiled by the Public Utility Law Project of New York (PULP).</p>
 
-    <div class="chart-box">
+    <figure class="chart-box">
       <iframe title="Con Edison Residential Arrears Top $898.8 Million in October 2026" aria-label="Table" id="datawrapper-chart-CMRVs" src="https://datawrapper.dwcdn.net/CMRVs/3/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="260" data-external="1"></iframe>
       <script type="text/javascript">window.addEventListener("message",function(a){if(void 0!==a.data["datawrapper-height"]){var e=document.querySelectorAll("iframe");for(var t in a.data["datawrapper-height"])for(var r,i=0;r=e[i];i++)if(r.contentWindow===a.source){var d=a.data["datawrapper-height"][t]+"px";r.style.height=d}}});</script>
-    </div>
+      <figcaption>October 2026 Con Edison residential arrears, delinquent accounts, average balances, and service terminations. Source: NYS Public Service Commission / PULP.</figcaption>
+    </figure>
 
     <p>Delinquent residential customers owed an average balance of $2,211 per account, while Con Edison recorded 22,939 residential service terminations during the reporting period. Utility advocates say fixed monthly bill credits under New York’s Energy Affordability Program fail to protect households facing steep delivery rate increases and seasonal cooling or heating spikes.</p>
 
